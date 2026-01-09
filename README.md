@@ -6,3 +6,13 @@ Estou à disposição para adquirir novos conhecimentos com todo mundo da comuni
 
 Tamo junto! 👊
 Obrigado.
+_________________________________________________________________________________________________________________________________
+In English:
+### Hey everyone! How's it going?
+
+My name is Luiz Henrique, and I'm starting out in programming projects to become a professional in the art of systems and gain more ground in the market.
+
+I'm available to learn new things from everyone in the community and to help in any way I can!
+
+We're in this together! 👊 
+Thanks.
